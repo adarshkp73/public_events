@@ -1,5 +1,114 @@
 {
-    "last_updated": "2026-11-29 01:30:18 UTC",
-    "total_events": 0,
-    "events": []
+    "last_updated": "2026-11-30 02:07:38 UTC",
+    "total_events": 12,
+    "events": [
+        {
+            "id": 1,
+            "event name": "the unbundling: AI in enterprise financial services",
+            "host": "data not provided/will be shared upon signup",
+            "date and time": "2026-11-30T04:30:00.000Z",
+            "venue": "Bengaluru",
+            "registration link": "https://lu.ma/yq5ckix6",
+            "image url": "https://images.lumacdn.com/uploads/61/3fb43c6e-680a-4516-a51e-fced163e32b4.jpg"
+        },
+        {
+            "id": 2,
+            "event name": "The Next Decade of Discovery: AI, Materials and the Future of Compute",
+            "host": "data not provided/will be shared upon signup",
+            "date and time": "2026-12-01T12:30:00.000Z",
+            "venue": "Bengaluru",
+            "registration link": "https://lu.ma/AIMaterialsCompute",
+            "image url": "https://images.lumacdn.com/uploads/59/132d7354-a518-4edd-b2fe-5445fba54ff4.png"
+        },
+        {
+            "id": 3,
+            "event name": "Turing in Bengaluru: India at the AI Frontier",
+            "host": "data not provided/will be shared upon signup",
+            "date and time": "2026-12-02T12:00:00.000Z",
+            "venue": "Bengaluru",
+            "registration link": "https://lu.ma/bkkfqqer",
+            "image url": "https://images.lumacdn.com/uploads/qg/c7976005-fbe6-489e-8bd7-de25a19375f4.png"
+        },
+        {
+            "id": 4,
+            "event name": "Proof of Motion - A physical AI demo night | Venture Catalysts x OpenAI",
+            "host": "data not provided/will be shared upon signup",
+            "date and time": "2026-12-04T12:30:00.000Z",
+            "venue": "Bengaluru",
+            "registration link": "https://lu.ma/9e4bqq9m",
+            "image url": "https://images.lumacdn.com/uploads/rj/e284a040-b8ae-4754-a10e-dfb54be4e57f.png"
+        },
+        {
+            "id": 5,
+            "event name": "Ship an AI Product in 3 Hours - Bengaluru Edition",
+            "host": "data not provided/will be shared upon signup",
+            "date and time": "2026-12-05T05:30:00.000Z",
+            "venue": "Bengaluru",
+            "registration link": "https://lu.ma/r7cow064",
+            "image url": "https://images.lumacdn.com/uploads/op/7a9b20f4-8eed-446e-9aa4-bb18a8b9b903.png"
+        },
+        {
+            "id": 6,
+            "event name": "Build Your First AI Agent: Hands-on Workshop for Beginners (HSR Layout)",
+            "host": "data not provided/will be shared upon signup",
+            "date and time": "2026-12-05T08:30:00.000Z",
+            "venue": "Bengaluru",
+            "registration link": "https://lu.ma/u0pyhl35",
+            "image url": "https://images.lumacdn.com/uploads/2c/f3a5082f-2fca-4395-8089-56d2c237c242.png"
+        },
+        {
+            "id": 7,
+            "event name": "Keyframe 01: A Gen-AI Media Mixer in BLR",
+            "host": "data not provided/will be shared upon signup",
+            "date and time": "2026-12-05T12:30:00.000Z",
+            "venue": "Bengaluru",
+            "registration link": "https://lu.ma/49iy3qry",
+            "image url": "https://images.lumacdn.com/uploads/z3/16eb5151-7c87-457f-9ecf-dd0d32f4f5cb.png"
+        },
+        {
+            "id": 8,
+            "event name": "Build a software factory that one-shots a CRM | Hack Hour by Observal",
+            "host": "data not provided/will be shared upon signup",
+            "date and time": "2026-12-12T09:30:00.000Z",
+            "venue": "Bengaluru",
+            "registration link": "https://lu.ma/MBsummit-observal",
+            "image url": "https://images.lumacdn.com/api-uploads/gb/c4e33ae5-3b16-460a-bd0a-34ea7e5866f5.png"
+        },
+        {
+            "id": 9,
+            "event name": "Find the zero-day exploitable vulnerabilities hiding in your tech stack | Hack Hour by Kira",
+            "host": "data not provided/will be shared upon signup",
+            "date and time": "2026-12-12T09:30:00.000Z",
+            "venue": "Bengaluru",
+            "registration link": "https://lu.ma/MBsummit-kira",
+            "image url": "https://images.lumacdn.com/api-uploads/y9/a45c3054-1791-4fbd-84c1-d56bd3a2f8d7.png"
+        },
+        {
+            "id": 10,
+            "event name": "Seed to Scale: Physical AI Applications",
+            "host": "data not provided/will be shared upon signup",
+            "date and time": "2026-12-16T09:00:00.000Z",
+            "venue": "Bengaluru",
+            "registration link": "https://lu.ma/jyuex7jw",
+            "image url": "https://images.lumacdn.com/uploads/ie/4360d6f6-cc63-450f-953a-e2aaa29f9450.jpg"
+        },
+        {
+            "id": 11,
+            "event name": "Bangalore Product Mixer #4 | Product Reactor",
+            "host": "data not provided/will be shared upon signup",
+            "date and time": "2027-02-06T12:30:00.000Z",
+            "venue": "Bengaluru",
+            "registration link": "https://lu.ma/232qy3xn",
+            "image url": "https://images.lumacdn.com/uploads/1u/8a1c42db-2417-4ac9-92ab-364b696243b6.png"
+        },
+        {
+            "id": 12,
+            "event name": "CYBERSECURITY: Inside the 2026 Payout API Attacks",
+            "host": "data not provided/will be shared upon signup",
+            "date and time": "2026-12-09T13:30:00.000Z",
+            "venue": "Mumbai",
+            "registration link": "https://lu.ma/bloofocus-ok8e",
+            "image url": "https://images.lumacdn.com/uploads/nb/922eaab0-16e2-44fd-a066-292e62b8335f.png"
+        }
+    ]
 }
