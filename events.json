@@ -1,24 +1,24 @@
 {
-    "last_updated": "2026-12-06 01:51:29 UTC",
-    "total_events": 7,
+    "last_updated": "2026-12-07 01:59:33 UTC",
+    "total_events": 8,
     "events": [
         {
             "id": 1,
-            "event name": "Terac Studios: Design Hackathon",
-            "host": "data not provided/will be shared upon signup",
-            "date and time": "2026-12-06T08:30:00.000Z",
-            "venue": "Bengaluru",
-            "registration link": "https://lu.ma/fd40bcep",
-            "image url": "https://images.lumacdn.com/uploads/c0/6839ba5d-e20f-436e-8f80-3f0f3573ffdf.jpg"
-        },
-        {
-            "id": 2,
             "event name": "When Should We Pause AI?",
             "host": "data not provided/will be shared upon signup",
             "date and time": "2026-12-08T13:00:00.000Z",
             "venue": "Bengaluru",
             "registration link": "https://lu.ma/f7u2dbkd",
             "image url": "https://images.lumacdn.com/uploads/di/5ae097f2-a182-4d5f-a927-6eb02e00d41f.png"
+        },
+        {
+            "id": 2,
+            "event name": "AI Hour with Go Girl",
+            "host": "data not provided/will be shared upon signup",
+            "date and time": "2026-12-12T05:30:00.000Z",
+            "venue": "Bengaluru",
+            "registration link": "https://lu.ma/lhln4y38",
+            "image url": "https://images.lumacdn.com/gallery-images/ui/01c9cb66-d401-4867-beb1-a105654060c5.png"
         },
         {
             "id": 3,
@@ -49,6 +49,15 @@
         },
         {
             "id": 6,
+            "event name": "Founders Day",
+            "host": "data not provided/will be shared upon signup",
+            "date and time": "2027-01-30T08:30:00.000Z",
+            "venue": "Bengaluru",
+            "registration link": "https://lu.ma/f1ru037d",
+            "image url": "https://images.lumacdn.com/uploads/1e/d8b1bfb5-c803-4a70-bb1c-3d328576674d.png"
+        },
+        {
+            "id": 7,
             "event name": "Bangalore Product Mixer #4 | Product Reactor",
             "host": "data not provided/will be shared upon signup",
             "date and time": "2027-02-06T12:30:00.000Z",
@@ -57,7 +66,7 @@
             "image url": "https://images.lumacdn.com/uploads/1u/8a1c42db-2417-4ac9-92ab-364b696243b6.png"
         },
         {
-            "id": 7,
+            "id": 8,
             "event name": "CYBERSECURITY: Inside the 2026 Payout API Attacks",
             "host": "data not provided/will be shared upon signup",
             "date and time": "2026-12-09T13:30:00.000Z",
