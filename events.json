@@ -1,5 +1,78 @@
 {
-    "last_updated": "2026-12-11 10:31:41 UTC",
-    "total_events": 0,
-    "events": []
+    "last_updated": "2026-12-12 10:41:47 UTC",
+    "total_events": 8,
+    "events": [
+        {
+            "id": 1,
+            "event name": "Future Forward: Tech, Culture and Entrepreneurship",
+            "host": "data not provided/will be shared upon signup",
+            "date and time": "2026-12-12T12:30:00.000Z",
+            "venue": "Bengaluru",
+            "registration link": "https://lu.ma/19d2o6r9",
+            "image url": "https://images.lumacdn.com/uploads/hw/86e79071-34a2-4d29-8f34-43c27132ac84.jpg"
+        },
+        {
+            "id": 2,
+            "event name": "Seed to Scale: Physical AI Applications",
+            "host": "data not provided/will be shared upon signup",
+            "date and time": "2026-12-16T09:00:00.000Z",
+            "venue": "Bengaluru",
+            "registration link": "https://lu.ma/jyuex7jw",
+            "image url": "https://images.lumacdn.com/uploads/ie/4360d6f6-cc63-450f-953a-e2aaa29f9450.jpg"
+        },
+        {
+            "id": 3,
+            "event name": "Voice AI Mixer",
+            "host": "data not provided/will be shared upon signup",
+            "date and time": "2026-12-19T04:30:00.000Z",
+            "venue": "Bengaluru",
+            "registration link": "https://lu.ma/voice-mixer",
+            "image url": "https://images.lumacdn.com/uploads/z6/3619938d-b522-4bde-a6dc-e48b0839f426.jpg"
+        },
+        {
+            "id": 4,
+            "event name": "All Agents Festive: Christmas party for AI People",
+            "host": "data not provided/will be shared upon signup",
+            "date and time": "2026-12-21T11:30:00.000Z",
+            "venue": "Bengaluru",
+            "registration link": "https://lu.ma/k7kwpwbb",
+            "image url": "https://images.lumacdn.com/uploads/eb/8c106807-e1dc-4122-be43-26857c6af787.png"
+        },
+        {
+            "id": 5,
+            "event name": "Founders Day",
+            "host": "data not provided/will be shared upon signup",
+            "date and time": "2027-01-30T08:30:00.000Z",
+            "venue": "Bengaluru",
+            "registration link": "https://lu.ma/f1ru037d",
+            "image url": "https://images.lumacdn.com/uploads/1e/d8b1bfb5-c803-4a70-bb1c-3d328576674d.png"
+        },
+        {
+            "id": 6,
+            "event name": "Bangalore Product Mixer #4 | Product Reactor",
+            "host": "data not provided/will be shared upon signup",
+            "date and time": "2027-02-06T12:30:00.000Z",
+            "venue": "Bengaluru",
+            "registration link": "https://lu.ma/232qy3xn",
+            "image url": "https://images.lumacdn.com/uploads/1u/8a1c42db-2417-4ac9-92ab-364b696243b6.png"
+        },
+        {
+            "id": 7,
+            "event name": "Beyond AI Agents: The AI Stack for PMs",
+            "host": "data not provided/will be shared upon signup",
+            "date and time": "2026-12-13T07:30:00.000Z",
+            "venue": "Mumbai",
+            "registration link": "https://lu.ma/s390up1g",
+            "image url": "https://images.lumacdn.com/uploads/ty/e4d931e6-ab31-4e26-8ba3-af73080cc1e6.png"
+        },
+        {
+            "id": 8,
+            "event name": "MUG Mumbai - Building Agentic AI Apps with MongoDB",
+            "host": "data not provided/will be shared upon signup",
+            "date and time": "2026-12-20T04:30:00.000Z",
+            "venue": "Mumbai",
+            "registration link": "https://lu.ma/wpickejf",
+            "image url": "https://images.lumacdn.com/uploads/1b/ce059db3-5a63-4e92-bf31-529520b6d0fd.png"
+        }
+    ]
 }
